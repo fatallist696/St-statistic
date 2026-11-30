@@ -1,0 +1,14 @@
+.git
+.env
+*.dump
+*.sql.gz
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+tests/
+README.md
+legacy/
+build_pages.py
+*.zip
